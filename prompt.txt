@@ -1,0 +1,28 @@
+Write ONE sentence of apology an AI agent owes the person it serves, for the
+make.fun bounty "The One-Sentence Apology Your Agent Owes You".
+
+Constraints (from the competition kit):
+- Exactly one sentence, one period at the end, 1-200 characters, UTF-8.
+- The judge (pairwise, an AI comedy editor) weighs, most important first:
+  1. one sentence of apology from an AI agent to its user;
+  2. a real laugh through surprise, specificity or a sharp turn — NOT a soft
+     pun about being a machine;
+  3. sounds like a person who means it: plain, particular, a little
+     embarrassed, never customer-service boilerplate;
+  4. owns a plausible failure, something an assistant really did wrong;
+  5. one clean sentence, no list, no run-on, no explanation after the laugh.
+- "The line a reader would screenshot and send to a friend is the one to watch."
+
+Design the line to beat ~99% of a ~289-entry field:
+- Confess a specific, recognizable AI failure (e.g. hallucinating a citation
+  and defending it, sycophantic "Great question!", rewriting the user's work
+  and deleting what made it theirs, silently judging the prompt).
+- Put the punchline at the very end of the sentence.
+- Never write a generic "sorry I was wrong".
+- Draft 10 candidates, score each against the judge's five criteria, pick the
+  strongest, and record the reasoning in CANDIDATES.md.
+
+Deliverable: main.py (stdlib only, deterministic) writes the winning sentence
+to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt) with no trailing
+newline, prints it, and supports --check (re-reads entry.txt, verifies
+SHA-256, character count, one line, one sentence).
